@@ -50,7 +50,7 @@ const Inicio = () => {
           textoBoton="Enviar correo"
           nombreIcono="mail"
           colorBoton="#F5C451"
-          onPress={() => mostrarDatos('Correo', 'santiagobui789@gmail.com')}
+          onPress={() => mostrarDatos('Correo', 'yeimipadilla085@gmail.com')}
         />
         <MiBoton
           textoBoton="Llamar"
@@ -71,14 +71,14 @@ const Inicio = () => {
           nombreIcono="logo-instagram"
           colorBoton="#F06A9B"
           onPress={() =>
-            mostrarDatos('Instagram', '@sanprox_art', 'https://www.instagram.com/sanprox_art/')
+            mostrarDatos('Instagram', '@Yeimy', 'httpsinstagram.com/yei')
           }
         />
         <MiBoton
           textoBoton="TikTok"
           nombreIcono="logo-tiktok"
           colorBoton="#C9D3E0"
-          onPress={() => mostrarDatos('TikTok', '@sanproxart', 'https://www.tiktok.com/@sanproxart')}
+          onPress={() => mostrarDatos('TikTok', '@Yeimy', 'httpstiktok.com/yei')}
         />
         <MiBoton
           textoBoton="Repositorios en GitHub"
@@ -87,8 +87,8 @@ const Inicio = () => {
           onPress={() =>
             mostrarDatos(
               'GitHub',
-              'github.com/sanlith340-droid',
-              'https://github.com/sanlith340-droid'
+              'github.com/yeimipadilla085-debug',
+              'https://github.com/yeimipadilla085-debug'
             )
           }
         />
