@@ -56,7 +56,7 @@ const Inicio = () => {
           textoBoton="Llamar"
           nombreIcono="call"
           colorBoton="#6EA8FE"
-          onPress={() => mostrarDatos('Teléfono', '3001436277')}
+          onPress={() => mostrarDatos('Teléfono', '3106231336')}
         />
         <MiBoton
           textoBoton="Facebook"

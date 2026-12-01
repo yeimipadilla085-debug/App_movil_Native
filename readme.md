@@ -1,6 +1,7 @@
 # App_movil_Native_San
 
-# Santiago Buitrago Goyeneche
+# yeimy
+
 
 ## Dependencias:
 

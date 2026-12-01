@@ -8,30 +8,30 @@ const hobbies = [
   {
     id: '1',
     nombre: 'Videojuegos',
-    descripcion: 'Estrategia y aventura',
+    descripcion: 'psicologia y novelas visuales',
     nombreIcono: 'game-controller-outline' as const,
-    detalle: 'Juego desde hace 8 años. Me gustan los juegos como Zelda , Sonic y Darksolus Entre muchos mas',
+    detalle: 'me gusta jugar roblox 😍',
   },
   {
     id: '2',
     nombre: 'Arte',
     descripcion: 'Obras de arte y dibujo',
     nombreIcono: 'brush-outline' as const,
-    detalle: 'Me gusta dibujar y crear historias con mis dibujos. ',
+    detalle: 'Me gusta dibujar y pintar cosas profundas  ',
   },
   {
     id: '3',
-    nombre: 'Ciclismo',
+    nombre: 'patinaje',
     descripcion: 'Ciclo rutas',
     nombreIcono: 'bicycle-outline' as const,
-    detalle: 'Recorro rutas de ciudad cada domingo con mi padre.',
+    detalle: 'me llama la atencion, me hace sentir libre',
   },
   {
     id: '4',
-    nombre: 'Lectura',
-    descripcion: 'Fantasía y ciencia ficción',
+    nombre: 'peliculas',
+    descripcion: 'Fantasía, terror, psicologia',
     nombreIcono: 'book-outline' as const,
-    detalle: 'Leo sobre fantasía y novelas de ciencia ficción. Como Rezero y Alien',
+    detalle: 'me encantan las peliculas de Tim Burton',
   },
 ];
 

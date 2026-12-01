@@ -1,12 +1,12 @@
 export const colores = {
-  fondo: '#141c5c',
-  tarjeta: '#3973e0',
+  fondo: '#cc9ae4',
+  tarjeta: '#ebbeeb',
   borde: '#24405F',
   texto: '#E8EEF7',
-  textoSuave: '#8FA3BC',
-  acento: '#5EEAD4',
+  textoSuave: '#a985be',
+  acento: '#9c0d84',
   // Color de lo que se está cursando actualmente (insignia morada del reto)
-  enCurso: '#7C3AED',
+  enCurso: '#9168d8',
   enCursoFondo: 'rgba(124, 58, 237, 0.18)',
 };
 

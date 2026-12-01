@@ -7,14 +7,14 @@ const estudios = [
   {
     id: '1',
     titulo: 'Bachiller',
-    institucion: 'Colegio Rodrigo Lara Bonilla',
+    institucion: 'Gerardo Paredes',
     anio: 2026,
     enCurso: false,
   },
   {
     id: '2',
     titulo: 'Técnico en software',
-    institucion: 'Colegio Rodrigo Lara Bonilla',
+    institucion: 'Gerardo Paredes',
     anio: 2026,
     enCurso: false,
   },

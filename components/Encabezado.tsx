@@ -15,8 +15,8 @@ const Encabezado = ({ nombreIcono = 'person' }: Props) => {
           <Ionicons name={nombreIcono} size={46} color={colores.acento} />
         </View>
       </View>
-      <Text style={estilos.nombre}>Santiago Buitrago Goyeneche</Text>
-      <Text style={estilos.subtitulo}>Tecnologo en Análisis y Desarrollo de Software y Ilustrador de internet</Text>
+      <Text style={estilos.nombre}>Yeimy Alejandra Padilla Gutierrez</Text>
+      <Text style={estilos.subtitulo}>Tecnologo en Análisis y Desarrollo de Software </Text>
     </View>
   );
 };

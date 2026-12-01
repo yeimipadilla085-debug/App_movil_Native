@@ -1,6 +1,11 @@
+
 {
   "name": "mi-hoja-de-vida",
   "version": "1.0.0",
+  "allowScripts": [
+    "esbuild",
+    "unrs-resolver"
+  ],
   "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
@@ -10,10 +15,10 @@
   "dependencies": {
     "@expo/metro-runtime": "~58.0.17",
     "@expo/vector-icons": "^15.0.0",
-    "expo": "^58.0.25",
+    "expo": "^58.1.0",
     "expo-constants": "~58.0.16",
     "expo-linking": "~58.0.17",
-    "expo-router": "~58.0.31",
+    "expo-router": "~58.0.33",
     "expo-status-bar": "~58.0.5",
     "react": "19.3.0",
     "react-dom": "19.3.0",
